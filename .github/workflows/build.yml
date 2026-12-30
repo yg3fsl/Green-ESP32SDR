@@ -1,7 +1,9 @@
-# Builds the three firmware images with PlatformIO.
-# Runs by hand (Actions > Build firmware > Run workflow) or when a tag like v3.0 is pushed.
-# A tag also attaches the .bin files to a GitHub Release.
-name: Build firmware
+# Two jobs:
+#  - release: when a tag like v3.0 is pushed, publishes a GitHub Release with the
+#    ready-made .bin files from bin/ and the enclosure print files.
+#  - build: run by hand (Actions > Firmware > Run workflow) to compile the three
+#    firmware images again with PlatformIO and download them as an artifact.
+name: Firmware
 
 on:
   workflow_dispatch:
@@ -12,7 +14,24 @@ permissions:
   contents: write
 
 jobs:
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Green ESP32SDR ${{ github.ref_name }}
+          body_path: .github/RELEASE_NOTES.md
+          files: |
+            bin/*.bin
+            bin/SHA256SUMS.txt
+            enclosure/Green_ESP32SDR_enclosure_print.3mf
+            enclosure/stl/*.stl
+
   build:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -44,9 +63,3 @@ jobs:
         with:
           name: Green_ESP32SDR_firmware
           path: out/
-
-      - name: Attach to release
-        if: startsWith(github.ref, 'refs/tags/')
-        uses: softprops/action-gh-release@v2
-        with:
-          files: out/*

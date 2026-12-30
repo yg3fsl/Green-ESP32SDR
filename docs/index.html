@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Green ESP32SDR – Standalone ESP32 KiwiSDR receiver (IP SDR monitor) with OLED 1.3" &amp; TFT 1.8" waterfall</title>
+<meta name="description" content="Green ESP32SDR is a standalone IP SDR monitor: an ESP32 that connects to any public KiwiSDR over WiFi, plays the audio and shows frequency, S-meter and waterfall on an OLED 1.3&quot; or TFT 1.8&quot; screen. Free firmware, wiring diagrams and 3D-printed case. By Haikal YG3FSL.">
+<meta name="keywords" content="ESP32, KiwiSDR, SDR, IP SDR monitor, WebSDR, ham radio, amateur radio, radio amatir, shortwave, waterfall, ST7735, SH1106, OLED, TFT, ESP32 radio, YG3FSL">
+<meta name="author" content="Haikal YG3FSL">
+<link rel="canonical" href="https://yg3fsl.github.io/Green-ESP32SDR/">
+<link rel="alternate" hreflang="en" href="https://yg3fsl.github.io/Green-ESP32SDR/">
+<link rel="alternate" hreflang="id" href="https://yg3fsl.github.io/Green-ESP32SDR/?lang=id">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Green ESP32SDR – Standalone ESP32 KiwiSDR receiver">
+<meta property="og:description" content="Tune any public KiwiSDR with a real knob. ESP32 + OLED 1.3&quot; or TFT 1.8&quot; with waterfall. Free firmware, wiring and 3D-printed case.">
+<meta property="og:url" content="https://yg3fsl.github.io/Green-ESP32SDR/">
+<meta property="og:image" content="https://yg3fsl.github.io/Green-ESP32SDR/images/social_preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yg3fsl.github.io/Green-ESP32SDR/images/social_preview.png">
+<meta name="theme-color" content="#070a08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Green ESP32SDR",
+ "description":"Standalone IP SDR monitor based on ESP32: a KiwiSDR client with OLED 1.3\" or TFT 1.8\" display, waterfall, web interface and 3D-printed case.",
+ "codeRepository":"https://github.com/yg3fsl/Green-ESP32SDR","programmingLanguage":"C++","runtimePlatform":"ESP32 (Arduino)",
+ "version":"3.0","image":"https://yg3fsl.github.io/Green-ESP32SDR/images/social_preview.png",
+ "author":{"@type":"Person","name":"Haikal YG3FSL"},
+ "keywords":"ESP32, KiwiSDR, SDR, ham radio, amateur radio, shortwave, waterfall"}
+</script>
+<style>
+:root{--bg:#070a08;--panel:#0e1510;--line:#1f2d22;--g:#6dff8a;--g2:#b6ffc4;--o:#ff8a1a;--t:#d7e6d9;--m:#8ea594}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--g)}
+.mono{font-family:ui-monospace,"JetBrains Mono","DejaVu Sans Mono",Consolas,monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,10,8,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:56px}
+nav .brand{font-weight:800;color:var(--g);text-decoration:none;letter-spacing:.3px}
+nav .links{display:flex;gap:16px;margin-left:auto;font-size:15px}
+nav .links a{color:var(--t);text-decoration:none}
+nav .links a:hover{color:var(--g)}
+.lang{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--m);padding:5px 10px;font:600 13px ui-monospace,monospace;cursor:pointer}
+.lang button.on{background:var(--g);color:#06210c}
+header{padding:70px 0 40px;background:radial-gradient(ellipse at 80% 20%,#142016 0%,transparent 60%)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.kick{color:var(--o);font:700 14px ui-monospace,monospace;letter-spacing:3px}
+h1{margin:10px 0 0;font-size:clamp(44px,7vw,74px);line-height:1.02;color:var(--g);text-shadow:0 0 18px rgba(80,255,120,.35)}
+.lead{font-size:21px;color:#cfe3d2;margin:18px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:700;text-decoration:none;border:1.5px solid var(--g);color:var(--g)}
+.btn.p{background:var(--g);color:#06210c}
+.btn:hover{filter:brightness(1.1)}
+.screen{border-radius:14px;padding:12px;background:#10161f;box-shadow:0 0 0 2px #26344a,0 20px 60px rgba(0,0,0,.55)}
+.screen img{display:block;width:100%;image-rendering:pixelated;border-radius:4px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:32px;margin:0 0 8px;color:var(--g2)}
+.sub{color:var(--m);margin:0 0 28px}
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,320px));gap:28px;justify-content:center}
+.video figure{margin:0}
+.video .fr{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video figcaption{text-align:center;margin-top:10px;font-weight:700}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 4px;font-size:22px}
+.card .tag{color:var(--o);font:700 13px ui-monospace,monospace;letter-spacing:1.5px}
+.card img{width:100%;border-radius:8px;margin:14px 0 6px;image-rendering:pixelated}
+.card ul{margin:8px 0 0;padding-left:20px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.feat b{display:block;color:var(--g2);margin-bottom:4px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal img{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff}
+.gal img.px{image-rendering:pixelated;background:#000}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 64px;position:relative}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--g);color:#06210c;font:800 17px/32px ui-monospace,monospace;text-align:center}
+footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--m);font-size:15px}
+html[lang=en] [data-l=id],html[lang=id] [data-l=en]{display:none!important}
+@media (max-width:820px){.hero,.cards{grid-template-columns:1fr}.feat,.gal{grid-template-columns:1fr 1fr}.videos{grid-template-columns:minmax(0,320px)}nav .links{display:none}}
+@media (max-width:520px){.feat,.gal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="brand" href="#top">Green ESP32SDR</a>
+ <div class="links">
+  <a href="#video"><span data-l="en">Video</span><span data-l="id">Video</span></a>
+  <a href="#versions"><span data-l="en">Versions</span><span data-l="id">Versi</span></a>
+  <a href="#build"><span data-l="en">Build</span><span data-l="id">Rakit</span></a>
+  <a href="https://github.com/yg3fsl/Green-ESP32SDR">GitHub</a>
+ </div>
+ <div class="lang"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-id" onclick="setLang('id')">ID</button></div>
+</div></nav>
+
+<header id="top"><div class="wrap hero">
+ <div>
+  <div class="kick">ESP32 · KIWISDR · HAM RADIO</div>
+  <h1>Green<br>ESP32SDR</h1>
+  <p class="lead" data-l="en">A standalone <b>IP SDR monitor</b>. An ESP32 logs on to any public KiwiSDR receiver over WiFi, plays the audio and shows frequency, S-meter and a live waterfall on its own screen. Tune it with a real knob, no PC needed.</p>
+  <p class="lead" data-l="id"><b>IP SDR monitor</b> stand-alone. ESP32 masuk ke penerima KiwiSDR publik mana pun lewat WiFi, memutar audionya, dan menampilkan frekuensi, S-meter, serta waterfall langsung di layarnya sendiri. Tala dengan knob sungguhan, tanpa PC.</p>
+  <div class="btns">
+   <a class="btn p" href="https://github.com/yg3fsl/Green-ESP32SDR/releases/latest"><span data-l="en">Download firmware</span><span data-l="id">Unduh firmware</span></a>
+   <a class="btn" href="https://github.com/yg3fsl/Green-ESP32SDR"><span data-l="en">Source on GitHub</span><span data-l="id">Kode di GitHub</span></a>
+  </div>
+ </div>
+ <div class="screen"><img src="images/tft18_waterfall.png" width="480" height="384" alt="Green ESP32SDR TFT 1.8 inch screen with frequency, S-meter and KiwiSDR waterfall"></div>
+</div></header>
+
+<section id="video"><div class="wrap">
+ <h2 data-l="en">See it working</h2><h2 data-l="id">Lihat cara kerjanya</h2>
+ <p class="sub" data-l="en">Test runs on real hardware.</p><p class="sub" data-l="id">Hasil uji coba di perangkat asli.</p>
+ <div class="videos">
+  <div class="video"><figure><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/WT2fB7iHEDc" title="Green ESP32SDR OLED 1.3 inch test" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption><span data-l="en">Version 1 — OLED 1.3"</span><span data-l="id">Versi 1 — OLED 1,3"</span></figcaption></figure></div>
+  <div class="video"><figure><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/SmVWeEjh-Ec" title="Green ESP32SDR TFT 1.8 inch test" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption><span data-l="en">Version 2 — TFT 1.8"</span><span data-l="id">Versi 2 — TFT 1,8"</span></figcaption></figure></div>
+ </div>
+</div></section>
+
+<section id="versions"><div class="wrap">
+ <h2 data-l="en">Two versions, one firmware</h2><h2 data-l="id">Dua versi, satu firmware</h2>
+ <p class="sub" data-l="en">Both are built from the same source code. Ready-made .bin files for each are on GitHub.</p>
+ <p class="sub" data-l="id">Keduanya dari kode sumber yang sama. File .bin siap pakai untuk masing-masing ada di GitHub.</p>
+ <div class="cards">
+  <div class="card"><div class="tag">VERSION 1</div><h3>OLED 1.3"</h3>
+   <img src="images/oled13_main.png" alt="Green ESP32SDR OLED 1.3 inch SH1106 screen">
+   <ul data-l="en"><li>SH1106 128×64 I2C OLED</li><li>EC11 / KY-040 rotary encoder</li><li>Scaled S-meter with peak hold</li><li>MAX98357A I2S amplifier + speaker</li></ul>
+   <ul data-l="id"><li>OLED SH1106 128×64 I2C</li><li>Rotary encoder EC11 / KY-040</li><li>S-meter berskala dengan peak hold</li><li>Amplifier I2S MAX98357A + speaker</li></ul>
+  </div>
+  <div class="card"><div class="tag">VERSION 2</div><h3>TFT 1.8" + waterfall</h3>
+   <img src="images/tft18_full_green.png" alt="Green ESP32SDR TFT 1.8 inch full layout green phosphor theme">
+   <ul data-l="en"><li>ST7735S 128×160 TFT module with EC11 knob and K0 button</li><li>Narrow waterfall, ±3.6 up to ±117 kHz</li><li>Orange or green phosphor theme</li><li>3D-printed case, 88 × 52 × 50 mm</li></ul>
+   <ul data-l="id"><li>Modul TFT ST7735S 128×160 dengan knob EC11 dan tombol K0</li><li>Waterfall sempit, ±3,6 sampai ±117 kHz</li><li>Tema fosfor oranye atau hijau</li><li>Case cetak 3D, 88 × 52 × 50 mm</li></ul>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2 data-l="en">Features</h2><h2 data-l="id">Fitur</h2>
+ <div class="feat" data-l="en">
+  <div><b>KiwiSDR client</b>Audio over WebSocket, LSB / USB / AM / CW / NBFM, ADPCM, adaptive buffer.</div>
+  <div><b>Up to 10 servers</b>Pick a saved KiwiSDR from the knob or the web page.</div>
+  <div><b>Ham bands + 11 m</b>160 m … 10 m, WWV 10 MHz, 11 m AM and USB presets.</div>
+  <div><b>Web interface</b>Tune, change settings, manage servers at esp32sdr.local.</div>
+  <div><b>Easy WiFi setup</b>Hotspot portal with scan, test and the reason when it fails.</div>
+  <div><b>Open hardware</b>Wiring diagrams, bill of materials and printable case.</div>
+ </div>
+ <div class="feat" data-l="id">
+  <div><b>Klien KiwiSDR</b>Audio lewat WebSocket, LSB / USB / AM / CW / NBFM, ADPCM, buffer adaptif.</div>
+  <div><b>Hingga 10 server</b>Pilih KiwiSDR tersimpan dari knob atau halaman web.</div>
+  <div><b>Band amatir + 11 m</b>160 m … 10 m, WWV 10 MHz, preset 11 m AM dan USB.</div>
+  <div><b>Antarmuka web</b>Tuning, pengaturan, dan kelola server di esp32sdr.local.</div>
+  <div><b>Setup WiFi mudah</b>Portal hotspot dengan pindai, uji, dan penyebab bila gagal.</div>
+  <div><b>Hardware terbuka</b>Diagram wiring, daftar komponen, dan case siap cetak.</div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2 data-l="en">Gallery</h2><h2 data-l="id">Galeri</h2>
+ <div class="gal">
+  <img class="px" src="images/tft18_waterfall_wide.png" alt="Wide waterfall view ±30 kHz on the TFT screen">
+  <img src="images/enclosure_render.png" alt="3D-printed enclosure for Green ESP32SDR">
+  <img class="px" src="images/tft18_waterfall.png" alt="Detailed waterfall ±3.6 kHz, orange phosphor theme">
+ </div>
+</div></section>
+
+<section id="build"><div class="wrap">
+ <h2 data-l="en">Build your own</h2><h2 data-l="id">Rakit sendiri</h2>
+ <div class="steps" data-l="en">
+  <div><b>Parts.</b> An ESP32 DevKit, the screen and an I2S amplifier. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/BOM.md">Bill of materials</a></div>
+  <div><b>Wiring.</b> <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/BUILD_OLED13.md">Version 1 (OLED 1.3")</a> · <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/BUILD_TFT18.md">Version 2 (TFT 1.8")</a></div>
+  <div><b>Flash the firmware</b> from your browser, no IDE needed. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/FLASHING.md">Flashing guide</a></div>
+  <div><b>Connect.</b> Join the WiFi <span class="mono">ESP32SDR-Setup</span>, open <span class="mono">192.168.4.1</span> and pick your home network. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/USER_GUIDE.md">User guide</a></div>
+  <div><b>Print the case</b> (Version 2): three parts, no supports. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/en/ENCLOSURE.md">Enclosure guide</a></div>
+ </div>
+ <div class="steps" data-l="id">
+  <div><b>Komponen.</b> ESP32 DevKit, layar, dan amplifier I2S. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/BOM.md">Daftar komponen</a></div>
+  <div><b>Wiring.</b> <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/BUILD_OLED13.md">Versi 1 (OLED 1,3")</a> · <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/BUILD_TFT18.md">Versi 2 (TFT 1,8")</a></div>
+  <div><b>Flash firmware</b> langsung dari browser, tanpa IDE. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/FLASHING.md">Panduan flashing</a></div>
+  <div><b>Sambungkan.</b> Masuk ke WiFi <span class="mono">ESP32SDR-Setup</span>, buka <span class="mono">192.168.4.1</span>, lalu pilih jaringan rumah. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/USER_GUIDE.md">Panduan pemakaian</a></div>
+  <div><b>Cetak case</b> (Versi 2): tiga bagian, tanpa support. <a href="https://github.com/yg3fsl/Green-ESP32SDR/blob/main/docs/id/ENCLOSURE.md">Panduan enclosure</a></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <p><b>Green ESP32SDR</b> · <span data-l="en">Edited and developed by</span><span data-l="id">Diedit dan dikembangkan oleh</span> <b>Haikal YG3FSL</b> · <span data-l="en">Original source:</span><span data-l="id">Sumber asli:</span> ESPica32</p>
+ <p><span data-l="en">Built with</span><span data-l="id">Dibuat dengan</span> Arduino-ESP32, LovyanGFX, U8g2. <span data-l="en">Thanks to every KiwiSDR owner who keeps a public receiver online.</span><span data-l="id">Terima kasih kepada semua pemilik KiwiSDR yang menjaga penerimanya tetap online untuk umum.</span> 73!</p>
+</div></footer>
+
+<script>
+function setLang(l){
+  document.documentElement.lang=l;
+  document.getElementById('b-en').className=l==='en'?'on':'';
+  document.getElementById('b-id').className=l==='id'?'on':'';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+(function(){
+  var q=new URLSearchParams(location.search).get('lang'), s=null;
+  try{s=localStorage.getItem('lang')}catch(e){}
+  var l=q||s||((navigator.language||'').toLowerCase().indexOf('id')===0?'id':'en');
+  setLang(l==='id'?'id':'en');
+})();
+</script>
+</body>
+</html>

@@ -3,6 +3,8 @@
 **IP SDR monitor stand-alone berbasis ESP32.**
 Alat ini tersambung lewat WiFi ke penerima [KiwiSDR](http://kiwisdr.com/) publik mana pun, memutar audionya lewat amplifier atau DAC I2S kecil, dan menampilkan frekuensi, mode, S-meter (serta waterfall langsung di versi TFT) di layarnya sendiri. Setelah setup WiFi pertama, alat ini tidak butuh PC atau HP lagi: tala dengan knob seperti radio sungguhan.
 
+🌐 **Website:** [yg3fsl.github.io/Green-ESP32SDR](https://yg3fsl.github.io/Green-ESP32SDR/) · 📦 **Unduh:** [rilis terbaru](https://github.com/yg3fsl/Green-ESP32SDR/releases/latest)
+
 🇬🇧 **[Read in English → README.md](README.md)**
 
 | Versi 1 — OLED 1,3" | Versi 2 — TFT 1,8" + enclosure |

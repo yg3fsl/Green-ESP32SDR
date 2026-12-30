@@ -3,6 +3,8 @@
 **A standalone IP SDR monitor based on the ESP32.**
 It connects over WiFi to any public [KiwiSDR](http://kiwisdr.com/) receiver, plays the audio through a small I2S amplifier or DAC, and shows frequency, mode, S-meter (and a live waterfall on the TFT version) on its own screen. After the first WiFi setup it needs no PC and no phone: tune it with the knob like a real radio.
 
+🌐 **Website:** [yg3fsl.github.io/Green-ESP32SDR](https://yg3fsl.github.io/Green-ESP32SDR/) · 📦 **Download:** [latest release](https://github.com/yg3fsl/Green-ESP32SDR/releases/latest)
+
 🇮🇩 **[Baca dalam Bahasa Indonesia → README.id.md](README.id.md)**
 
 | Version 1 — OLED 1.3" | Version 2 — TFT 1.8" + enclosure |
