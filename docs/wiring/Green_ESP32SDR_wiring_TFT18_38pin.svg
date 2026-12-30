@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1240" viewBox="0 0 1700 1240">
+<defs><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="0.6" cy="0.6" r="0.7" fill="#cfcfcf"/></pattern></defs>
+<rect width="1700" height="1240" fill="#fff"/><rect width="1700" height="1240" fill="url(#dots)"/>
+<rect x="20" y="20" width="1660" height="1200" rx="0" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="34" y="34" width="1632" height="1172" rx="0" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<text x="170.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">1</text>
+<text x="170.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">1</text>
+<polyline points="306.0,20 306.0,34" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="306.0,1206 306.0,1220" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="442.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">2</text>
+<text x="442.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">2</text>
+<polyline points="578.0,20 578.0,34" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="578.0,1206 578.0,1220" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="714.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">3</text>
+<text x="714.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">3</text>
+<polyline points="850.0,20 850.0,34" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="850.0,1206 850.0,1220" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="986.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">4</text>
+<text x="986.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">4</text>
+<polyline points="1122.0,20 1122.0,34" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1122.0,1206 1122.0,1220" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="1258.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">5</text>
+<text x="1258.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">5</text>
+<polyline points="1394.0,20 1394.0,34" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1394.0,1206 1394.0,1220" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="1530.0" y="31" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">6</text>
+<text x="1530.0" y="1217" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">6</text>
+<text x="27" y="184.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">A</text>
+<text x="1673" y="184.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">A</text>
+<polyline points="20,327.0 34,327.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1666,327.0 1680,327.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="27" y="477.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">B</text>
+<text x="1673" y="477.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">B</text>
+<polyline points="20,620.0 34,620.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1666,620.0 1680,620.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="27" y="770.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">C</text>
+<text x="1673" y="770.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">C</text>
+<polyline points="20,913.0 34,913.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1666,913.0 1680,913.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round"/>
+<text x="27" y="1063.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">D</text>
+<text x="1673" y="1063.5" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#8a8a8a" text-anchor="middle" font-weight="400">D</text>
+<text x="60" y="70" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="22" fill="#000" text-anchor="start" font-weight="700">Green ESP32SDR v3.0 - Wiring ESP32 DevKitC 38 pin (WROOM-32D)</text>
+<text x="60" y="94" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#8a8a8a" text-anchor="start" font-weight="400">Urutan kabel sama dengan urutan header modul: tidak ada kabel yang menyilang. GPIO0 / 2 / 12 (strapping) sengaja dikosongkan.</text>
+<rect x="260" y="500" width="1196" height="150" rx="0" fill="#ffffef" stroke="#880000" stroke-width="1.8"/>
+<rect x="1456" y="550" width="44" height="50" rx="0" fill="#fff" stroke="#880000" stroke-width="1.8"/>
+<text x="1478" y="620" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#8a8a8a" text-anchor="middle" font-weight="400">USB</text>
+<text x="858" y="580" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000080" text-anchor="middle" font-weight="700">U1  ESP32-WROOM-32D  ·  DevKitC 38 pin (tampak atas, USB di kanan)</text>
+<polyline points="300,474 300,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="300" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="300" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">GND</text>
+<polyline points="362,474 362,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="362" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="362" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">23</text>
+<polyline points="424,474 424,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="424" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="424" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">22</text>
+<polyline points="486,474 486,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="486" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="486" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">TX</text>
+<polyline points="548,474 548,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="548" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="548" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">RX</text>
+<polyline points="610,474 610,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="610" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="610" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">21</text>
+<polyline points="672,474 672,500" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="672" cy="512" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="672" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">GND</text>
+<polyline points="734,474 734,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="734" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="734" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">19</text>
+<polyline points="796,474 796,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="796" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="796" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">18</text>
+<polyline points="858,474 858,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="858" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="858" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">5</text>
+<polyline points="920,474 920,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="920" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="920" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">17</text>
+<polyline points="982,474 982,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="982" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="982" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">16</text>
+<polyline points="1044,474 1044,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1044" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="1044" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">4</text>
+<polyline points="1106,474 1106,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1106" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1106" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">0</text>
+<polyline points="1168,474 1168,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1168" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1168" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">2</text>
+<polyline points="1230,474 1230,500" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1230" cy="512" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="1230" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">15</text>
+<polyline points="1292,474 1292,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1292" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1292" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">D1</text>
+<polyline points="1354,474 1354,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1354" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1354" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">D0</text>
+<polyline points="1416,474 1416,500" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1416" cy="512" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1416" y="536" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">CLK</text>
+<polyline points="300,650 300,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="300" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="300" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">3V3</text>
+<polyline points="362,650 362,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="362" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="362" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">EN</text>
+<polyline points="424,650 424,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="424" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="424" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">VP</text>
+<polyline points="486,650 486,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="486" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="486" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">VN</text>
+<polyline points="548,650 548,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="548" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="548" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">34</text>
+<polyline points="610,650 610,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="610" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="610" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">35</text>
+<polyline points="672,650 672,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="672" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="672" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">32</text>
+<polyline points="734,650 734,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="734" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="734" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">33</text>
+<polyline points="796,650 796,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="796" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="796" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">25</text>
+<polyline points="858,650 858,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="858" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="858" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">26</text>
+<polyline points="920,650 920,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="920" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="920" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">27</text>
+<polyline points="982,650 982,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="982" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="982" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">14</text>
+<polyline points="1044,650 1044,676" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1044" cy="638" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1044" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">12</text>
+<polyline points="1106,650 1106,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1106" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="1106" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">GND</text>
+<polyline points="1168,650 1168,676" fill="none" stroke="#c9a0a0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1168" cy="638" r="5" fill="none" stroke="#c9a0a0" stroke-width="1.4"/>
+<text x="1168" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#9a9a9a" text-anchor="middle" font-weight="400">13</text>
+<polyline points="1230,650 1230,676" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1230" cy="638" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1230" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">D2</text>
+<polyline points="1292,650 1292,676" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1292" cy="638" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1292" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">D3</text>
+<polyline points="1354,650 1354,676" fill="none" stroke="#d9a9a9" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1354" cy="638" r="5" fill="none" stroke="#d9a9a9" stroke-width="1.4"/>
+<text x="1354" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#b07070" text-anchor="middle" font-weight="400">CMD</text>
+<polyline points="1416,650 1416,676" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1416" cy="638" r="5" fill="none" stroke="#880000" stroke-width="1.4"/>
+<text x="1416" y="624" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">5V</text>
+<text x="517.0" y="466" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#cc0000" text-anchor="middle" font-weight="700">Serial</text>
+<text x="1137.0" y="466" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#cc0000" text-anchor="middle" font-weight="700">strapping</text>
+<text x="1044" y="694" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#cc0000" text-anchor="middle" font-weight="700">strapping</text>
+<text x="1354.0" y="466" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#cc0000" text-anchor="middle" font-weight="700">flash: jangan dipakai</text>
+<text x="1292.0" y="694" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#cc0000" text-anchor="middle" font-weight="700">flash: jangan dipakai</text>
+<rect x="260" y="150" width="1010" height="230" rx="0" fill="#ffffef" stroke="#880000" stroke-width="1.8"/>
+<text x="260" y="124" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000080" text-anchor="start" font-weight="700">U2</text>
+<text x="260" y="141" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#000080" text-anchor="start" font-weight="400">Modul 1.8" TFT ST7735S + EC11 + K0 (header 12 pin)</text>
+<rect x="486" y="172" width="230" height="110" fill="none" stroke="#880000" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="601" y="232" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="middle" font-weight="400">TFT 128x160</text>
+<circle cx="1106" cy="230" r="34" fill="none" stroke="#880000" stroke-width="1.5"/>
+<text x="1106" y="234" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="middle" font-weight="400">EC11</text>
+<rect x="898" y="208" width="44" height="44" fill="none" stroke="#880000" stroke-width="1.5"/>
+<text x="920" y="234" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="middle" font-weight="400">K0</text>
+<polyline points="300,380 300,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="300" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">GND</text>
+<text x="304" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">1</text>
+<polyline points="300,404 300,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="295" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 295 446.0)">GND</text>
+<polyline points="331,380 331,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="331" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">VCC</text>
+<text x="335" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">2</text>
+<polyline points="362,380 362,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="362" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">SCL</text>
+<text x="366" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">3</text>
+<polyline points="362,404 362,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="357" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 357 446.0)">TFT_SCK</text>
+<polyline points="424,380 424,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="424" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">SDA</text>
+<text x="428" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">4</text>
+<polyline points="424,404 424,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="419" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 419 446.0)">TFT_MOSI</text>
+<polyline points="610,380 610,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="610" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">RES</text>
+<text x="614" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">5</text>
+<polyline points="610,404 610,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="605" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 605 446.0)">TFT_RES</text>
+<polyline points="734,380 734,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="734" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">DC</text>
+<text x="738" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">6</text>
+<polyline points="734,404 734,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="729" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 729 446.0)">TFT_DC</text>
+<polyline points="796,380 796,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="796" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">CS</text>
+<text x="800" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">7</text>
+<polyline points="796,404 796,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="791" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 791 446.0)">TFT_CS</text>
+<polyline points="858,380 858,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="858" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">BLK</text>
+<text x="862" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">8</text>
+<polyline points="858,404 858,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="853" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 853 446.0)">TFT_BLK</text>
+<polyline points="920,380 920,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="920" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">A</text>
+<text x="924" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">9</text>
+<polyline points="920,404 920,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="915" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 915 446.0)">ENC_A</text>
+<polyline points="982,380 982,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="982" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">B</text>
+<text x="986" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">10</text>
+<polyline points="982,404 982,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="977" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 977 446.0)">ENC_B</text>
+<polyline points="1044,380 1044,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1044" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">PUSH</text>
+<text x="1048" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">11</text>
+<polyline points="1044,404 1044,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1039" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 1039 446.0)">ENC_SW</text>
+<polyline points="1230,380 1230,404" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1230" y="370" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">K0</text>
+<text x="1234" y="398" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">12</text>
+<polyline points="1230,404 1230,474" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1225" y="446.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 1225 446.0)">K0</text>
+<polyline points="331,404 331,420 308,420" fill="none" stroke="#d02020" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M308,420 A8,8 0 0 0 292,420" fill="none" stroke="#d02020" stroke-width="2.6"/>
+<polyline points="292,420 230,420 230,700 300,700 300,676" fill="none" stroke="#d02020" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="222" y="580" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#d02020" text-anchor="middle" font-weight="700" transform="rotate(-90 222 580)">VCC → 3V3 (bukan 5V)</text>
+<rect x="756" y="790" width="452" height="110" rx="0" fill="#ffffef" stroke="#880000" stroke-width="1.8"/>
+<text x="756" y="922" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#000080" text-anchor="start" font-weight="700">U3  MAX98357A I2S amp 3 W (header 7 pin)</text>
+<polyline points="796,766 796,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="796" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">LRC</text>
+<text x="800" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">1</text>
+<polyline points="796,766 796,676" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="791" y="724.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 791 724.0)">I2S_LRC</text>
+<polyline points="858,766 858,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="858" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">BCLK</text>
+<text x="862" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">2</text>
+<polyline points="858,766 858,676" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="853" y="724.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 853 724.0)">I2S_BCLK</text>
+<polyline points="920,766 920,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="920" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">DIN</text>
+<text x="924" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">3</text>
+<polyline points="920,766 920,676" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="915" y="724.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 915 724.0)">I2S_DIN</text>
+<polyline points="982,766 982,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="982" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">GAIN</text>
+<text x="986" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">4</text>
+<polyline points="976,744 988,756" fill="none" stroke="#1060d0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="976,756 988,744" fill="none" stroke="#1060d0" stroke-width="2" stroke-linejoin="round"/>
+<text x="982" y="738" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#1060d0" text-anchor="middle" font-weight="700">NC</text>
+<polyline points="1044,766 1044,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1044" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">SD</text>
+<text x="1048" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">5</text>
+<polyline points="1038,744 1050,756" fill="none" stroke="#1060d0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1038,756 1050,744" fill="none" stroke="#1060d0" stroke-width="2" stroke-linejoin="round"/>
+<text x="1044" y="738" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#1060d0" text-anchor="middle" font-weight="700">NC</text>
+<polyline points="1106,766 1106,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1106" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">GND</text>
+<text x="1110" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">6</text>
+<polyline points="1106,766 1106,676" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1101" y="724.0" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11" fill="#000080" text-anchor="middle" font-weight="700" transform="rotate(-90 1101 724.0)">GND</text>
+<polyline points="1168,766 1168,790" fill="none" stroke="#880000" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1168" y="810" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#222222" text-anchor="middle" font-weight="700">Vin</text>
+<text x="1172" y="782" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10" fill="#880000" text-anchor="start" font-weight="400">7</text>
+<polyline points="1168,766 1168,714 1416,714 1416,676" fill="none" stroke="#d02020" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="1292.0" y="730" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#d02020" text-anchor="middle" font-weight="700">Vin → 5V</text>
+<polyline points="1208,825 1280,825 1280,837" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="1208,865 1280,865 1280,853" fill="none" stroke="#008800" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1214" y="820" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#880000" text-anchor="start" font-weight="700">+</text>
+<text x="1214" y="880" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#880000" text-anchor="start" font-weight="700">−</text>
+<rect x="1280" y="833" width="14" height="24" rx="0" fill="#ffffef" stroke="#880000" stroke-width="1.8"/>
+<polygon points="1294,833 1316,815 1316,875 1294,857" fill="#ffffef" stroke="#880000" stroke-width="1.8"/>
+<text x="1342" y="839" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000080" text-anchor="start" font-weight="700">LS1</text>
+<text x="1342" y="857" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#000080" text-anchor="start" font-weight="400">Speaker 4-8 Ω</text>
+<rect x="60" y="960" width="300" height="146" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<rect x="60" y="960" width="300" height="26" fill="#eef3ff" stroke="#555" stroke-width="1"/>
+<text x="70" y="978" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#000" text-anchor="start" font-weight="700">Modul TFT → ESP32</text>
+<text x="70" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">GND</text>
+<text x="122" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GND</text>
+<text x="70" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">VCC</text>
+<text x="122" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#cc0000" text-anchor="start" font-weight="700">3V3 ★</text>
+<text x="70" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">SCL</text>
+<text x="122" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO23</text>
+<text x="70" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">SDA</text>
+<text x="122" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO22</text>
+<text x="70" y="1081" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">RES</text>
+<text x="122" y="1081" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO21</text>
+<text x="70" y="1101" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">DC</text>
+<text x="122" y="1101" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO19</text>
+<text x="220" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">CS</text>
+<text x="272" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO18</text>
+<text x="220" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">BLK</text>
+<text x="272" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO5</text>
+<text x="220" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">A</text>
+<text x="272" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO17</text>
+<text x="220" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">B</text>
+<text x="272" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO16</text>
+<text x="220" y="1081" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">PUSH</text>
+<text x="272" y="1081" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO4</text>
+<text x="220" y="1101" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">K0</text>
+<text x="272" y="1101" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO15</text>
+<rect x="380" y="960" width="300" height="106" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<rect x="380" y="960" width="300" height="26" fill="#eef3ff" stroke="#555" stroke-width="1"/>
+<text x="390" y="978" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12.5" fill="#000" text-anchor="start" font-weight="700">MAX98357A → ESP32</text>
+<text x="390" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">LRC</text>
+<text x="442" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO25</text>
+<text x="390" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">BCLK</text>
+<text x="442" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO26</text>
+<text x="390" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">DIN</text>
+<text x="442" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GPIO27</text>
+<text x="390" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">GAIN</text>
+<text x="442" y="1061" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">— kosong</text>
+<text x="540" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">SD</text>
+<text x="592" y="1001" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">— kosong</text>
+<text x="540" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">GND</text>
+<text x="592" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">GND</text>
+<text x="540" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#880000" text-anchor="start" font-weight="700">Vin</text>
+<text x="592" y="1041" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="12" fill="#008800" text-anchor="start" font-weight="700">5V</text>
+<rect x="700" y="960" width="420" height="160" rx="0" fill="#fff" stroke="#555" stroke-width="1"/>
+<text x="712" y="980" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="13" fill="#000" text-anchor="start" font-weight="700">Catatan:</text>
+<text x="712" y="1002" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">1. config.h: BOARD_38PIN 1 (sudah bawaan).</text>
+<text x="712" y="1021" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">2. VCC modul TFT ke 3V3, BUKAN 5V.</text>
+<text x="712" y="1040" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">3. Jangan sambungkan GPIO0, GPIO2, GPIO12, TX/RX,</text>
+<text x="712" y="1059" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">    dan pin flash (D0-D3, CMD, CLK).</text>
+<text x="712" y="1078" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">4. Semua GND disatukan.</text>
+<text x="712" y="1097" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="11.5" fill="#111" text-anchor="start" font-weight="400">5. Speaker hanya ke + / − MAX98357A.</text>
+<rect x="1146" y="1010" width="520" height="196" rx="0" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<rect x="1146" y="1010" width="520" height="64" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1154" y="1025" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">TITLE:</text>
+<text x="1154" y="1063" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="18" fill="#000" text-anchor="start" font-weight="700">Green ESP32SDR - TFT 1.8" 38 pin</text>
+<rect x="1146" y="1074" width="340" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1154" y="1089" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">Company / Dev by:</text>
+<text x="1154" y="1107" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="18" fill="#000080" text-anchor="start" font-weight="800">YG3FSL</text>
+<rect x="1486" y="1074" width="180" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1494" y="1089" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">REV:</text>
+<text x="1494" y="1107" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="15" fill="#000" text-anchor="start" font-weight="700">v3.0 (38 pin)</text>
+<rect x="1146" y="1118" width="340" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1154" y="1133" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">Source:</text>
+<text x="1154" y="1151" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000" text-anchor="start" font-weight="600">ESPica32</text>
+<rect x="1486" y="1118" width="180" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1494" y="1133" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">Date:</text>
+<text x="1494" y="1151" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000" text-anchor="start" font-weight="600">2026-12-28</text>
+<rect x="1146" y="1162" width="340" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1154" y="1177" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">Drawn By:</text>
+<text x="1154" y="1195" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000" text-anchor="start" font-weight="600">YG3FSL</text>
+<rect x="1486" y="1162" width="180" height="44" rx="0" fill="none" stroke="#555" stroke-width="1"/>
+<text x="1494" y="1177" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="10.5" fill="#8a8a8a" text-anchor="start" font-weight="400">Sheet:</text>
+<text x="1494" y="1195" font-family="Arial, 'Helvetica Neue', Inter, sans-serif" font-size="14" fill="#000" text-anchor="start" font-weight="600">1 / 1</text>
+</svg>
