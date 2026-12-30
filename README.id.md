@@ -13,6 +13,15 @@ Alat ini tersambung lewat WiFi ke penerima [KiwiSDR](http://kiwisdr.com/) publik
 
 ---
 
+## Video demo
+
+Hasil uji coba di perangkat asli (klik untuk memutar di YouTube):
+
+| Versi 1 — OLED 1,3" | Versi 2 — TFT 1,8" |
+|---|---|
+| [![Video uji coba Green ESP32SDR OLED 1,3](https://img.youtube.com/vi/WT2fB7iHEDc/hqdefault.jpg)](https://youtube.com/shorts/WT2fB7iHEDc) | [![Video uji coba Green ESP32SDR TFT 1,8](https://img.youtube.com/vi/SmVWeEjh-Ec/hqdefault.jpg)](https://youtube.com/shorts/SmVWeEjh-Ec) |
+| [▶ youtube.com/shorts/WT2fB7iHEDc](https://youtube.com/shorts/WT2fB7iHEDc) | [▶ youtube.com/shorts/SmVWeEjh-Ec](https://youtube.com/shorts/SmVWeEjh-Ec) |
+
 ## Dua versi, satu firmware
 
 | | **Versi 1 — OLED 1,3"** | **Versi 2 — TFT 1,8"** |
@@ -76,7 +85,7 @@ File di `bin/` dikompilasi dengan Arduino-ESP32 2.0.17 dan GCC 8.4.0 (esp-2021r2
 
 ## Status
 
-Firmware v3.0. Versi TFT dikembangkan dan dicoba pada ESP32-WROOM-32D DevKitC dengan modul TFT 1,8" + EC11. File .bin di rilis ini adalah hasil kompilasi terbaru dari kode terakhir, jadi laporkan apa pun yang tidak berjalan di bagian Issues, beserta foto rakitan Anda.
+Firmware v3.0. Kedua versi sudah diuji coba di perangkat asli: lihat [video demo](#video-demo). Versi TFT berjalan pada ESP32-WROOM-32D DevKitC dengan modul TFT 1,8" + EC11. Laporkan apa pun yang tidak berjalan di bagian Issues, beserta foto rakitan Anda.
 
 ## Kredit
 

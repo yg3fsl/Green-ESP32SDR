@@ -13,7 +13,17 @@ It connects over WiFi to any public [KiwiSDR](http://kiwisdr.com/) receiver, pla
 
 
 Case For 1,3 inch pocket : buy me a coffee please :)   https://cults3d.com/:5605124
+
 ---
+
+## Demo videos
+
+Test runs on real hardware (click to play on YouTube):
+
+| Version 1 — OLED 1.3" | Version 2 — TFT 1.8" |
+|---|---|
+| [![Green ESP32SDR OLED 1.3 test video](https://img.youtube.com/vi/WT2fB7iHEDc/hqdefault.jpg)](https://youtube.com/shorts/WT2fB7iHEDc) | [![Green ESP32SDR TFT 1.8 test video](https://img.youtube.com/vi/SmVWeEjh-Ec/hqdefault.jpg)](https://youtube.com/shorts/SmVWeEjh-Ec) |
+| [▶ youtube.com/shorts/WT2fB7iHEDc](https://youtube.com/shorts/WT2fB7iHEDc) | [▶ youtube.com/shorts/SmVWeEjh-Ec](https://youtube.com/shorts/SmVWeEjh-Ec) |
 
 ## Two versions, one firmware
 
@@ -78,7 +88,7 @@ The files in `bin/` were compiled with Arduino-ESP32 2.0.17 and GCC 8.4.0 (esp-2
 
 ## Status
 
-Firmware v3.0. The TFT version was developed and tried on an ESP32-WROOM-32D DevKitC with the 1.8" TFT + EC11 module. The .bin files in this release are fresh builds of the latest code, so please report anything that does not work in the Issues, together with photos of your build.
+Firmware v3.0. Both versions have been tried on real hardware: see the [demo videos](#demo-videos). The TFT version runs on an ESP32-WROOM-32D DevKitC with the 1.8" TFT + EC11 module. Please report anything that does not work in the Issues, together with photos of your build.
 
 ## Credits
 

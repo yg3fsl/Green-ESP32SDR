@@ -2,6 +2,8 @@
 
 🇬🇧 [English version](../en/BUILD_TFT18.md) · [← Kembali ke README](../../README.id.md)
 
+▶ **Video uji coba:** [youtube.com/shorts/SmVWeEjh-Ec](https://youtube.com/shorts/SmVWeEjh-Ec)
+
 ![Wiring TFT 38 pin](../wiring/Green_ESP32SDR_wiring_TFT18_38pin.png)
 
 Diagram: 38 pin [PDF](../wiring/Green_ESP32SDR_wiring_TFT18_38pin.pdf) · [SVG](../wiring/Green_ESP32SDR_wiring_TFT18_38pin.svg) — 30 pin [PNG](../wiring/Green_ESP32SDR_wiring_TFT18_30pin.png) · [PDF](../wiring/Green_ESP32SDR_wiring_TFT18_30pin.pdf)

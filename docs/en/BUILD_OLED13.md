@@ -2,6 +2,8 @@
 
 🇮🇩 [Versi Bahasa Indonesia](../id/BUILD_OLED13.md) · [← Back to README](../../README.md)
 
+▶ **Demo video:** [youtube.com/shorts/WT2fB7iHEDc](https://youtube.com/shorts/WT2fB7iHEDc)
+
 ![Wiring OLED 1.3"](../wiring/Green_ESP32SDR_wiring_OLED13.png)
 
 Diagram as [PDF](../wiring/Green_ESP32SDR_wiring_OLED13.pdf) · [SVG](../wiring/Green_ESP32SDR_wiring_OLED13.svg)
