@@ -11,6 +11,8 @@ It connects over WiFi to any public [KiwiSDR](http://kiwisdr.com/) receiver, pla
 
 ![3D-printed enclosure](docs/images/enclosure_render.png)
 
+
+Case For 1,3 inch pocket : buy me a coffee please :)   https://cults3d.com/:5605124
 ---
 
 ## Two versions, one firmware
