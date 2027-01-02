@@ -79,6 +79,14 @@ h2{font-size:32px;margin:0 0 8px;color:var(--g2)}
 .steps{counter-reset:s;display:grid;gap:14px}
 .steps div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 64px;position:relative}
 .steps div:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--g);color:#06210c;font:800 17px/32px ui-monospace,monospace;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center}
+.stat .n{font:800 34px/1.1 ui-monospace,"JetBrains Mono",monospace;color:var(--g)}
+.stat .l{color:var(--m);font-size:14px;margin-top:4px}
+.stat img{height:22px;margin-top:8px}
+#flags{margin-top:20px;text-align:center}
+#flags img{max-width:100%}
+@media (max-width:820px){.stats{grid-template-columns:1fr 1fr}}
 footer{padding:36px 0 50px;border-top:1px solid var(--line);color:var(--m);font-size:15px}
 html[lang=en] [data-l=id],html[lang=id] [data-l=en]{display:none!important}
 @media (max-width:820px){.hero,.cards{grid-template-columns:1fr}.feat,.gal{grid-template-columns:1fr 1fr}.videos{grid-template-columns:minmax(0,320px)}nav .links{display:none}}
@@ -185,6 +193,20 @@ html[lang=en] [data-l=id],html[lang=id] [data-l=en]{display:none!important}
  </div>
 </div></section>
 
+<section id="stats"><div class="wrap">
+ <h2 data-l="en">Project stats</h2><h2 data-l="id">Statistik proyek</h2>
+ <p class="sub" data-l="en">Live numbers from GitHub and from visitors of this page.</p>
+ <p class="sub" data-l="id">Angka langsung dari GitHub dan dari pengunjung halaman ini.</p>
+ <div class="stats">
+  <a class="stat" href="https://github.com/yg3fsl/Green-ESP32SDR/stargazers" style="text-decoration:none"><div class="n" id="s-stars">–</div><div class="l">★ GitHub stars</div></a>
+  <a class="stat" href="https://github.com/yg3fsl/Green-ESP32SDR/forks" style="text-decoration:none"><div class="n" id="s-forks">–</div><div class="l">⑂ Forks</div></a>
+  <a class="stat" href="https://github.com/yg3fsl/Green-ESP32SDR/watchers" style="text-decoration:none"><div class="n" id="s-watch">–</div><div class="l"><span data-l="en">Watchers</span><span data-l="id">Pemantau</span></div></a>
+  <a class="stat" href="https://hits.sh/yg3fsl.github.io/Green-ESP32SDR/" style="text-decoration:none"><div class="l"><span data-l="en">Page visits</span><span data-l="id">Kunjungan halaman</span></div><img src="https://hits.sh/yg3fsl.github.io/Green-ESP32SDR.svg?label=visits&amp;color=1f9d3a&amp;labelColor=0e1510" alt="Page visits counter"></a>
+ </div>
+ <!-- FLAG COUNTER: paste the Flag Counter code from flagcounter.com inside this div -->
+ <div id="flags"></div>
+</div></section>
+
 <footer><div class="wrap">
  <p><b>Green ESP32SDR</b> · <span data-l="en">Edited and developed by</span><span data-l="id">Diedit dan dikembangkan oleh</span> <b>Haikal YG3FSL</b> · <span data-l="en">Original source:</span><span data-l="id">Sumber asli:</span> ESPica32</p>
  <p><span data-l="en">Built with</span><span data-l="id">Dibuat dengan</span> Arduino-ESP32, LovyanGFX, U8g2. <span data-l="en">Thanks to every KiwiSDR owner who keeps a public receiver online.</span><span data-l="id">Terima kasih kepada semua pemilik KiwiSDR yang menjaga penerimanya tetap online untuk umum.</span> 73!</p>
@@ -202,6 +224,14 @@ function setLang(l){
   try{s=localStorage.getItem('lang')}catch(e){}
   var l=q||s||((navigator.language||'').toLowerCase().indexOf('id')===0?'id':'en');
   setLang(l==='id'?'id':'en');
+})();
+(function(){
+  fetch('https://api.github.com/repos/yg3fsl/Green-ESP32SDR').then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d) return;
+    document.getElementById('s-stars').textContent=d.stargazers_count;
+    document.getElementById('s-forks').textContent=d.forks_count;
+    document.getElementById('s-watch').textContent=d.subscribers_count;
+  }).catch(function(){});
 })();
 </script>
 </body>

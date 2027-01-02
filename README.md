@@ -1,5 +1,7 @@
 # Green ESP32SDR
 
+[![GitHub stars](https://img.shields.io/github/stars/yg3fsl/Green-ESP32SDR?style=flat&color=2ea043)](https://github.com/yg3fsl/Green-ESP32SDR/stargazers) [![Forks](https://img.shields.io/github/forks/yg3fsl/Green-ESP32SDR?style=flat)](https://github.com/yg3fsl/Green-ESP32SDR/forks) [![Last commit](https://img.shields.io/github/last-commit/yg3fsl/Green-ESP32SDR)](https://github.com/yg3fsl/Green-ESP32SDR/commits/main) [![Hits](https://hits.sh/github.com/yg3fsl/Green-ESP32SDR.svg?label=views)](https://hits.sh/github.com/yg3fsl/Green-ESP32SDR/)
+
 **A standalone IP SDR monitor based on the ESP32.**
 It connects over WiFi to any public [KiwiSDR](http://kiwisdr.com/) receiver, plays the audio through a small I2S amplifier or DAC, and shows frequency, mode, S-meter (and a live waterfall on the TFT version) on its own screen. After the first WiFi setup it needs no PC and no phone: tune it with the knob like a real radio.
 

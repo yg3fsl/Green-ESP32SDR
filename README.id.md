@@ -1,5 +1,7 @@
 # Green ESP32SDR
 
+[![GitHub stars](https://img.shields.io/github/stars/yg3fsl/Green-ESP32SDR?style=flat&color=2ea043)](https://github.com/yg3fsl/Green-ESP32SDR/stargazers) [![Forks](https://img.shields.io/github/forks/yg3fsl/Green-ESP32SDR?style=flat)](https://github.com/yg3fsl/Green-ESP32SDR/forks) [![Last commit](https://img.shields.io/github/last-commit/yg3fsl/Green-ESP32SDR)](https://github.com/yg3fsl/Green-ESP32SDR/commits/main) [![Hits](https://hits.sh/github.com/yg3fsl/Green-ESP32SDR.svg?label=views)](https://hits.sh/github.com/yg3fsl/Green-ESP32SDR/)
+
 **IP SDR monitor stand-alone berbasis ESP32.**
 Alat ini tersambung lewat WiFi ke penerima [KiwiSDR](http://kiwisdr.com/) publik mana pun, memutar audionya lewat amplifier atau DAC I2S kecil, dan menampilkan frekuensi, mode, S-meter (serta waterfall langsung di versi TFT) di layarnya sendiri. Setelah setup WiFi pertama, alat ini tidak butuh PC atau HP lagi: tala dengan knob seperti radio sungguhan.
 
